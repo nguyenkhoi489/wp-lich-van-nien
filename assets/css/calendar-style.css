@@ -126,6 +126,7 @@
 .tt_ngay_3 {
     width: 14%;
     text-align: center;
+    padding-right: 30px;
 }
 /* .kc_tt_ngay {
   font-size: 14px;
