@@ -98,3 +98,21 @@ function lvn_ajax_load_day() {
         'html' => $calendar_html
     ));
 }
+
+// Load only month grid (for month navigation)
+add_action('wp_ajax_lvn_load_month_grid', 'lvn_ajax_load_month_grid');
+add_action('wp_ajax_nopriv_lvn_load_month_grid', 'lvn_ajax_load_month_grid');
+
+function lvn_ajax_load_month_grid() {
+    check_ajax_referer('wp_lvn_nonce', 'nonce');
+    
+    $month = isset($_POST['month']) ? intval($_POST['month']) : date('n');
+    $year = isset($_POST['year']) ? intval($_POST['year']) : date('Y');
+    
+    $generator = new WP_LVN_Calendar_Generator();
+    $grid_html = $generator->generate_month_grid_only($month, $year);
+    
+    wp_send_json_success(array(
+        'html' => $grid_html
+    ));
+}

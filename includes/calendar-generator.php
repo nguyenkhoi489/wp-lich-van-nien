@@ -133,9 +133,23 @@ class WP_LVN_Calendar_Generator
     }
 
     /**
+     * Generate only month grid (for AJAX month navigation)
+     */
+    public function generate_month_grid_only($month, $year)
+    {
+        $today = array(
+            'day'   => date('j'),
+            'month' => date('n'),
+            'year'  => date('Y')
+        );
+        
+        return $this->generate_month_grid($month, $year, $today);
+    }
+    
+    /**
      * Generate month grid view (bottom section)
      */
-    private function generate_month_grid($month, $year, $today)
+    public function generate_month_grid($month, $year, $today)
     {
         $prev_month = $month - 1;
         $prev_year = $year;
