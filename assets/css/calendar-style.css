@@ -1,0 +1,405 @@
+/**
+ * WP Lịch Vạn Niên - Combined View Styles
+ * Single-day detail (top) + Month grid (bottom)
+ */
+
+:root {
+  --lvn-primary-green: #098d4b;
+  --lvn-text-dark: #333333;
+  --lvn-text-gray: #666666;
+  --lvn-red: #ff0000;
+  --lvn-blue: #2c7fb8;
+  --lvn-blue-light: #d9eeff;
+  --lvn-yellow-light: #fff3e0;
+  --lvn-gray-light: #f5f5f5;
+}
+
+/* Main Wrapper */
+.lvn-calendar-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
+    sans-serif;
+}
+
+/* ===== PART 1: SINGLE-DAY DETAIL VIEW ===== */
+
+#cunghoangdao {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.hdngay {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ngay_nd1 {
+  background: var(--lvn-primary-green);
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.ngay_nd2 {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.ngay_nd2 form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ngay_nd2 #blue {
+  font-size: 80px;
+  font-weight: bold;
+  color: var(--lvn-blue);
+  display: inline-block;
+  margin: 0 20px;
+  min-width: 100px;
+  text-align: center;
+  line-height: 1;
+}
+
+.prev_date,
+.next_date {
+  font-size: 40px;
+  color: #68686b;
+  cursor: pointer;
+  user-select: none;
+  padding: 0;
+  display: inline-block;
+  transition: opacity 0.2s;
+}
+
+.prev_date:hover,
+.next_date:hover {
+  opacity: 0.8;
+}
+
+.ngay_nd3 {
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    color: red;
+    line-height: 24px;
+}
+
+.ngay_nd4 {
+    text-align: center;
+    font-size: 12px;
+    color: #575858;
+    line-height: 18px;
+}
+.tt_ngay {
+    color: #4b4b4b;
+    font-size: 12px;
+    padding: 5px 0 0;
+}
+.tt_ngay table {
+    border: none;
+}
+.tt_ngay_1 {
+  width: 5%;
+}
+.tt_ngay tbody tr td {
+    border: none;
+}table td:first-child, table th:first-child {
+    padding-left: 12px;
+}
+.tt_ngay_2 {
+    width: 32%;
+    text-align: center;
+    color: #4b4b4b;
+    font-size: 12px;
+    line-height: 16px;
+    margin-right: 11%;
+}
+.tt_ngay_3 {
+    width: 14%;
+    text-align: center;
+}
+/* .kc_tt_ngay {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--lvn-text-dark); */
+/* } */
+.tt_ngay_4 {
+    width: 29%;
+    text-align: center;
+    color: #4b4b4b;
+    font-size: 12px;
+}
+.tt_ngay tbody tr td {
+    border: none;
+}
+.lvs_thu {
+    line-height: 22px;
+    color: #bf060d;
+    font-size: 16px;
+    font-weight: 700;
+}
+.tt_ngay_1 {
+    width: 1%;
+}
+.lvs_thu-al {
+  font-size: 12px;
+  color: var(--lvn-text-gray);
+  margin-top: 3px;
+}
+.lvs_am {
+    line-height: 33px;
+    color: #333;
+    font-size: 30px;
+    font-weight: 700;
+}
+.kc_tt_ngay {
+    vertical-align: middle;
+}
+.image_zodiac {
+    background: url(/wp-content/plugins/wp-lich-van-nien/assets/images/zodiac.png) no-repeat center;
+    height: 50px;
+    margin: auto;
+}
+
+.zodiac_Ty {
+    background-position: 0 0;
+    width: 45px
+}
+
+.zodiac_Suu {
+    background-position: -43px 0;
+    width: 50px
+}
+
+.zodiac_Dan {
+    background-position: -91px 0;
+    width: 50px
+}
+
+.zodiac_Mao {
+    background-position: -142px 0;
+    width: 65px
+}
+
+.zodiac_Thin {
+    background-position: -208px 0;
+    width: 45px
+}
+
+.zodiac_Ti {
+    background-position: -252px 0;
+    width: 45px
+}
+
+.zodiac_Ngo {
+    background-position: -302px 0;
+    width: 45px
+}
+
+.zodiac_Mui {
+    background-position: -347px 0;
+    width: 45px
+}
+
+.zodiac_Than {
+    background-position: -393px 0;
+    width: 45px
+}
+
+.zodiac_Dau {
+    background-position: -439px 0;
+    width: 47px
+}
+
+.zodiac_Tuat {
+    background-position: -489px 0;
+    width: 47px
+}
+
+.zodiac_Hoi {
+    background-position: -540px 0;
+    width: 55px
+}
+#oclock {
+  font-size: 15px;
+  color: var(--lvn-primary-green);
+  font-weight: 600;
+}
+
+/* ===== PART 2: MONTH GRID VIEW ===== */
+
+.lvn-month-grid {
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lvn-grid-header {
+  background: var(--lvn-primary-green);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lvn-grid-title {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  flex: 1;
+  text-align: center;
+}
+
+.lvn-nav-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.lvn-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+.lvn-day-headers {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: var(--lvn-primary-green);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.lvn-day-header {
+  text-align: center;
+  padding: 12px 5px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.lvn-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0;
+}
+
+.lvn-day {
+  min-height: 100px;
+  padding: 8px;
+  border-right: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.lvn-day:nth-child(7n) {
+  border-right: none;
+}
+
+.lvn-day.empty {
+  background: var(--lvn-gray-light);
+  pointer-events: none;
+  cursor: default;
+}
+
+.lvn-day:not(.empty):hover {
+  background: #f9f9f9;
+}
+
+.solar-date {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--lvn-text-dark);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.lvn-day.sunday .solar-date {
+  color: var(--lvn-red);
+}
+
+.lvn-day.today {
+  background: var(--lvn-blue-light);
+}
+
+.lvn-day.special {
+  background: var(--lvn-yellow-light);
+}
+
+.lunar-date {
+  font-size: 13px;
+  color: var(--lvn-text-gray);
+  line-height: 1.2;
+  margin-bottom: 2px;
+}
+
+.lvn-day.sunday .lunar-date {
+  color: var(--lvn-red);
+}
+
+.can-chi {
+  font-size: 12px;
+  color: var(--lvn-text-gray);
+  line-height: 1.2;
+}
+
+.special-label {
+  font-size: 11px;
+  color: var(--lvn-red);
+  font-weight: 600;
+  margin-top: 4px;
+  line-height: 1.2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+ 
+  .prev_date,
+  .next_date {
+    font-size: 30px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .ngay_nd1,
+  .lvn-grid-title {
+    font-size: 14px;
+  }
+
+  .ngay_nd2 #blue {
+    font-size: 50px;
+  }
+
+  .lvn-day {
+    min-height: 70px;
+    padding: 4px;
+  }
+
+  .solar-date {
+    font-size: 18px;
+  }
+
+  .lunar-date,
+  .can-chi {
+    font-size: 9px;
+  }
+}
